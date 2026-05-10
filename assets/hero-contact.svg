@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="cg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f4dccb"/>
+      <stop offset="55%" stop-color="#cd9580"/>
+      <stop offset="100%" stop-color="#3a261f"/>
+    </linearGradient>
+    <radialGradient id="cglow" cx="0.5" cy="0.5" r="0.7">
+      <stop offset="0%" stop-color="#ffdec3" stop-opacity="0.85"/>
+      <stop offset="70%" stop-color="#3a261f" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="csoft"><feGaussianBlur stdDeviation="55"/></filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#cg)"/>
+  <rect width="1600" height="900" fill="url(#cglow)"/>
+  <g filter="url(#csoft)" opacity="0.85">
+    <ellipse cx="800" cy="400" rx="420" ry="280" fill="#f5cfb3"/>
+    <ellipse cx="200" cy="700" rx="280" ry="200" fill="#a06753"/>
+    <ellipse cx="1380" cy="700" rx="260" ry="200" fill="#915a48"/>
+  </g>
+</svg>

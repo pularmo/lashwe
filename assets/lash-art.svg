@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="la1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5d6bd"/>
+      <stop offset="100%" stop-color="#c98b6f"/>
+    </linearGradient>
+    <radialGradient id="la2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#3a2520" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="300" cy="300" r="260" fill="url(#la1)"/>
+  <circle cx="300" cy="300" r="260" fill="url(#la2)"/>
+  <g fill="none" stroke="#3a2520" stroke-linecap="round">
+    <path d="M120 320 Q300 320 480 320" stroke-width="3"/>
+    <g stroke-width="2.4">
+      <path d="M150 320 Q140 280 120 240"/>
+      <path d="M180 320 Q172 270 160 220"/>
+      <path d="M215 320 Q210 260 200 200"/>
+      <path d="M250 320 Q252 250 245 188"/>
+      <path d="M285 320 Q290 248 290 180"/>
+      <path d="M315 320 Q310 248 310 180"/>
+      <path d="M350 320 Q348 250 355 188"/>
+      <path d="M385 320 Q390 260 400 200"/>
+      <path d="M420 320 Q428 270 440 220"/>
+      <path d="M450 320 Q460 280 480 240"/>
+    </g>
+  </g>
+  <g fill="#3a2520">
+    <circle cx="300" cy="345" r="6"/>
+  </g>
+  <g stroke="#a8835f" stroke-width="1.2" fill="none" opacity="0.7">
+    <path d="M80 80 Q140 100 180 60"/>
+    <path d="M520 80 Q460 100 420 60"/>
+    <path d="M80 520 Q140 500 180 540"/>
+    <path d="M520 520 Q460 500 420 540"/>
+  </g>
+  <g fill="#d8b27a" opacity="0.85">
+    <circle cx="100" cy="100" r="5"/>
+    <circle cx="500" cy="100" r="5"/>
+    <circle cx="100" cy="500" r="5"/>
+    <circle cx="500" cy="500" r="5"/>
+  </g>
+</svg>

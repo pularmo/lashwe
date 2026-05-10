@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 60" role="img" aria-label="Lashify Me">
+  <defs>
+    <linearGradient id="lashGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3a2a25"/>
+      <stop offset="100%" stop-color="#7a4d3f"/>
+    </linearGradient>
+  </defs>
+  <!-- Lash mark -->
+  <g transform="translate(8 18)" fill="none" stroke="url(#lashGrad)" stroke-linecap="round" stroke-width="2">
+    <path d="M2 18 Q14 18 26 18" stroke-width="2.2"/>
+    <path d="M5 18 Q4 10 1 4"/>
+    <path d="M9 18 Q9 9 7 2"/>
+    <path d="M14 18 Q15 8 14 0"/>
+    <path d="M19 18 Q21 9 23 2"/>
+    <path d="M23 18 Q26 11 29 5"/>
+    <circle cx="14" cy="22" r="1.6" fill="url(#lashGrad)" stroke="none"/>
+  </g>
+  <!-- Wordmark -->
+  <g font-family="'Cormorant Garamond', 'Playfair Display', Georgia, serif" fill="#2c1f1a">
+    <text x="48" y="32" font-size="22" font-weight="500" letter-spacing="0.5">Lashify</text>
+    <text x="48" y="32" font-size="22" font-weight="500" letter-spacing="0.5" font-style="italic" dx="64">Me</text>
+  </g>
+  <text x="48" y="48" font-family="'Inter', sans-serif" font-size="7" letter-spacing="3" fill="#7a6157">MOBILE&#160;BEAUTY&#160;·&#160;EST&#160;2023</text>
+</svg>
